@@ -2,12 +2,10 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=1AF700&center=true&vCenter=true&width=600&height=65&lines=Hey+I'm+Shreya;I+code,+learn+and+build+things!)](https://git.io/typing-svg)
 
-
-
-<table width="100%">
+<table width="60%">
   <tr>
     <td width="310" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/Shreya657/Shreya657/main/Screenshot%202026-12-11%20013127.png" width="290" alt="Shreya_profile" />
+      <img src="https://raw.githubusercontent.com/Shreya657/Shreya657/main/Screenshot%202026-12-11%20013127.png" width="390" alt="Shreya_profile" />
     </td>
     <td align="left" valign="middle">
 
