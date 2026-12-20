@@ -425,7 +425,7 @@ def draw(theme, st):
         b.append(f'<rect x="{x + .5}" y="{ly_ - 9.5}" width="11" height="11" fill="none" stroke="{theme["empty"]}"/>')
         anim = f' style="{shown((fills[s], T_SLEEP))}"' if s in fills else ""
         b.append(f'<rect{anim} x="{x}" y="{ly_ - 10}" width="12" height="12" fill="{theme["accent"]}"/>')
-     b.append(f'<text class="cap" x="{rx}" y="{sy + sh - 34}">runs on loud music &amp; commits</text>')
+    b.append(f'<text class="cap" x="{rx}" y="{sy + sh - 34}">runs on loud music &amp; commits</text>')
     b.append(f'<text class="cap" x="{rx}" y="{sy + sh - 12}">no pushes? just vibing in sleep mode</text>')
 
     title = (f"a tiny pixel hamster pops up when a commit drops in, makes V-signs and says hi, i'm shreya, then puts "
