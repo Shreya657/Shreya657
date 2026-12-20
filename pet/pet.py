@@ -17,21 +17,32 @@ Standard library only; the art in art/ is drawn once, ahead of time.
 """
 import base64, datetime as dt, json, os, re, urllib.request
 
-USER = "heymuskann"
-JOINED = dt.date(2026, 4, 11)          # the day the account was made: the hamster's birthday
+USER = "Shreya657"
+JOINED = dt.date(2024, 1, 1)          # the day the account was made: the hamster's birthday
 HERE = os.path.dirname(os.path.abspath(__file__))
+# Example dark-terminal / warm orange palette
+PAPER, NAVY, FIELD = "#F5F8FD", "#0A0A0A", "#F97316"
+LSQ, LINE, GROUND = "#FB923C", "#FDBA74", "#E5E7EB"
+WHITE = "#FFFFFF"
+SKY, INK, SHADE = "#141414", "#0A0A0A", "#050505"
+DOT, CLOUD = "#262626", "#333333"
+TILE, CREAM = "#F97316", "#FDE68A"
+THEMES = {
+    "light": {"card": "#FFFFFF", "edge": "#E5E7EB", "accent": "#EA580C", "text": "#111827", "soft": "#6B7280", "empty": "#D1D5DB", "bezel": "#111827"},
+    "dark": {"card": "#0D1117", "edge": "#21262D", "accent": "#F97316", "text": "#E6EDF3", "soft": "#8B949E", "empty": "#30363D", "bezel": "#30363D"},
+}
 
 # supermemory's brand colours, plus the banner's own navy, ink and orange tile
-PAPER, NAVY, FIELD = "#F5F8FD", "#0A182F", "#0562EF"
-LSQ, LINE, GROUND = "#6D9EF2", "#9FBFF5", "#DBE6F5"
-WHITE = "#FFFFFF"
-SKY, INK, SHADE = "#183885", "#0A1B55", "#03164A"
-DOT, CLOUD = "#264CA0", "#2B53AA"      # the sky's pixel dots and clouds, a step lighter than its navy
-TILE, CREAM = "#F87014", "#EBD38E"      # a commit: the banner's memory tile
-THEMES = {
-    "light": {"card": PAPER, "edge": GROUND, "accent": FIELD, "text": NAVY, "soft": "#5B6B86", "empty": LINE, "bezel": NAVY},
-    "dark": {"card": NAVY, "edge": "#1F2E4A", "accent": LSQ, "text": GROUND, "soft": "#8C9DBA", "empty": "#2C3D5E", "bezel": "#2C3D5E"},
-}
+# PAPER, NAVY, FIELD = "#F5F8FD", "#0A182F", "#0562EF"
+# LSQ, LINE, GROUND = "#6D9EF2", "#9FBFF5", "#DBE6F5"
+# WHITE = "#FFFFFF"
+# SKY, INK, SHADE = "#183885", "#0A1B55", "#03164A"
+# DOT, CLOUD = "#264CA0", "#2B53AA"      # the sky's pixel dots and clouds, a step lighter than its navy
+# TILE, CREAM = "#F87014", "#EBD38E"      # a commit: the banner's memory tile
+# THEMES = {
+#     "light": {"card": PAPER, "edge": GROUND, "accent": FIELD, "text": NAVY, "soft": "#5B6B86", "empty": LINE, "bezel": NAVY},
+#     "dark": {"card": NAVY, "edge": "#1F2E4A", "accent": LSQ, "text": GROUND, "soft": "#8C9DBA", "empty": "#2C3D5E", "bezel": "#2C3D5E"},
+# }
 
 
 # ------------------------------------------------------------------ data
@@ -114,6 +125,13 @@ GLYPHS = {
     "1": [".#.", "##.", ".#.", ".#.", ".#.", ".#.", "###", "...", "..."],
     ",": [".", ".", ".", ".", ".", ".", "#", "#", "."],
     "'": ["#", "#", ".", ".", ".", ".", ".", ".", "."],
+    "b": ["#...", "#...", "###.", "#..#", "#..#", "#..#", "###.", "....", "...."],
+    "c": ["....", "....", ".###", "#...", "#...", "#...", ".###", "....", "...."],
+    "d": ["...#", "...#", ".###", "#..#", "#..#", "#..#", ".###", "....", "...."],
+    "f": ["..##", ".#..", "####", ".#..", ".#..", ".#..", ".#..", "....", "...."],
+    "l": ["#.", "#.", "#.", "#.", "#.", "#.", "##", "..", ".."],
+    "w": [".....", ".....", "#...#", "#...#", "#.#.#", "#.#.#", ".#.#.", ".....", "....."],
+    "v": ["....", "....", "#..#", "#..#", "#..#", ".##.", ".##.", "....", "...."],
 }
 U, SPACE, PITCH = 3, 3, 11     # bubble pixel, columns between words, rows between lines
 CLOUDS = ["...##...", ".#####..", "########"]
@@ -223,9 +241,11 @@ def draw(theme, st):
     T_WAKE, T_BUB, T_GLASS, T_HOP, T_OUT, T_SLEEP = 1.4, 2.35, 4.15, 6.6, 10.9, 11.3
     T_DOWN = T_SLEEP + .45
     FALLS = [(0.85, -36), (1.55, 44)]
-    LINES = [[("hi,", 2.55, 1), ("i'm", 2.9, 1), ("muskan", 3.25, 2)],          # (word, when it appears, syllables)
-             [("gtm", 4.7, 3), ("engineer", 5.05, 3)],
-             [("at", 5.45, 1), ("supermemory", 5.8, 5)]]
+   LINES = [
+        [("hi,", 2.55, 1), ("i'm", 2.9, 1), ("shreya", 3.25, 2)],
+        [("backend", 4.7, 2), ("and", 5.05, 1)],
+        [("full", 5.35, 1), ("stack", 5.65, 1), ("dev", 5.95, 1)],
+    ]
     asleep, awake = [(0, T_WAKE), (T_SLEEP, CYCLE)], [(T_WAKE, T_SLEEP)]
     chatter = [(1.8, 2.04)] + [(t + .04 + j * .12, t + .04 + j * .12 + .085)      # open to catch the commit, then talk
                                for line in LINES for _, t, n in line for j in range(n)]
