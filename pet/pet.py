@@ -392,7 +392,7 @@ def draw(theme, st):
                         (t, f"opacity:0;transform:translateY(6px);{SPRING}"),
                         (t + .24, "opacity:1;transform:translateY(0)"),
                         (CYCLE, "opacity:1;transform:translateY(0)"))
-            words.append(f'<g fill="{FIELD if w == "muskan" else INK}" style="{pop}">'
+            words.append(f'<g fill="{FIELD if w == "shreya" else INK}" style="{pop}">'
                          f'{pixword(w, wx + col * U, wy + k * PITCH * U)}</g>')
             col += wordw(w) + SPACE
     bub = track((0, "opacity:0;transform:scale(.25)"),
