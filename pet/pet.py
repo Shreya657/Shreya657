@@ -415,7 +415,7 @@ def draw(theme, st):
         b.append(f'<text class="k" x="{rx}" y="{y}">{k}</text>')
         if v:
             b.append(f'<text class="v" x="{vx}" y="{y}">{v}</text>')
-           b.append(f'<text class="v" x="{vx}" y="92" style="opacity:0;{shown(*asleep)}">idle</text>')
+    b.append(f'<text class="v" x="{vx}" y="92" style="opacity:0;{shown(*asleep)}">idle</text>')
     b.append(f'<text class="v" x="{vx}" y="92" style="{shown(*awake)}">shipping</text>')
     ly_ = 92 + 4 * 28
     b.append(f'<text class="k" x="{rx}" y="{ly_}">UPTIME</text>')
@@ -428,7 +428,7 @@ def draw(theme, st):
     b.append(f'<text class="cap" x="{rx}" y="{sy + sh - 34}">runs on commits &amp; coffee</text>')
     b.append(f'<text class="cap" x="{rx}" y="{sy + sh - 12}">no pushes, enters sleep mode</text>')
 
-title = (f"a tiny pixel hamster pops up when a commit drops in, makes V-signs and says hi, i'm shreya, then puts "
+    title = (f"a tiny pixel hamster pops up when a commit drops in, makes V-signs and says hi, i'm shreya, then puts "
              f"on its glasses for backend and full stack dev. it ate {plural(st['week'], 'contribution')} this week "
              f"and is on a {st['streak']} day streak")
     keyframes = "".join(f"@keyframes {name}{{{body}}}" for body, name in kf.items())
