@@ -18,7 +18,7 @@ Standard library only; the art in art/ is drawn once, ahead of time.
 import base64, datetime as dt, json, os, re, urllib.request
 
 USER = "Shreya657"
-JOINED = dt.date(2024, 9, 17)          # the day the account was made: the hamster's birthday
+JOINED = dt.date(2024, 1, 7)          # the day the account was made: the hamster's birthday
 HERE = os.path.dirname(os.path.abspath(__file__))
 # Example dark-terminal / warm orange palette
 PAPER, NAVY, FIELD = "#F5F8FD", "#0A0A0A", "#F97316"
