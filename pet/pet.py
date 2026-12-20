@@ -18,7 +18,7 @@ Standard library only; the art in art/ is drawn once, ahead of time.
 import base64, datetime as dt, json, os, re, urllib.request
 
 USER = "Shreya657"
-JOINED = dt.date(2024, 1, 1)          # the day the account was made: the hamster's birthday
+JOINED = dt.date(2024, 9, 17)          # the day the account was made: the hamster's birthday
 HERE = os.path.dirname(os.path.abspath(__file__))
 # Example dark-terminal / warm orange palette
 PAPER, NAVY, FIELD = "#F5F8FD", "#0A0A0A", "#F97316"
@@ -415,21 +415,21 @@ def draw(theme, st):
         b.append(f'<text class="k" x="{rx}" y="{y}">{k}</text>')
         if v:
             b.append(f'<text class="v" x="{vx}" y="{y}">{v}</text>')
-    b.append(f'<text class="v" x="{vx}" y="92" style="opacity:0;{shown(*asleep)}">sleepy</text>')
-    b.append(f'<text class="v" x="{vx}" y="92" style="{shown(*awake)}">happy</text>')
+           b.append(f'<text class="v" x="{vx}" y="92" style="opacity:0;{shown(*asleep)}">idle</text>')
+    b.append(f'<text class="v" x="{vx}" y="92" style="{shown(*awake)}">shipping</text>')
     ly_ = 92 + 4 * 28
-    b.append(f'<text class="k" x="{rx}" y="{ly_}">LOVE</text>')
+    b.append(f'<text class="k" x="{rx}" y="{ly_}">UPTIME</text>')
     fills = {7: FALLS[0][0] + 0.47, 8: FALLS[1][0] + 0.47, 9: T_HOP + 0.25}
     for s in range(10):
         x = vx + s * 16
         b.append(f'<rect x="{x + .5}" y="{ly_ - 9.5}" width="11" height="11" fill="none" stroke="{theme["empty"]}"/>')
         anim = f' style="{shown((fills[s], T_SLEEP))}"' if s in fills else ""
         b.append(f'<rect{anim} x="{x}" y="{ly_ - 10}" width="12" height="12" fill="{theme["accent"]}"/>')
-    b.append(f'<text class="cap" x="{rx}" y="{sy + sh - 34}">it hoards my commits</text>')
-    b.append(f'<text class="cap" x="{rx}" y="{sy + sh - 12}">no commits, it naps</text>')
+    b.append(f'<text class="cap" x="{rx}" y="{sy + sh - 34}">runs on commits &amp; coffee</text>')
+    b.append(f'<text class="cap" x="{rx}" y="{sy + sh - 12}">no pushes, enters sleep mode</text>')
 
-    title = (f"a tiny pixel hamster pops up when a commit drops in, makes V-signs and says hi, i'm muskan, then puts "
-             f"on its glasses for gtm engineer at supermemory. it ate {plural(st['week'], 'contribution')} this week "
+title = (f"a tiny pixel hamster pops up when a commit drops in, makes V-signs and says hi, i'm shreya, then puts "
+             f"on its glasses for backend and full stack dev. it ate {plural(st['week'], 'contribution')} this week "
              f"and is on a {st['streak']} day streak")
     keyframes = "".join(f"@keyframes {name}{{{body}}}" for body, name in kf.items())
     return (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" '
