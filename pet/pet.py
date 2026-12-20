@@ -21,15 +21,16 @@ USER = "Shreya657"
 JOINED = dt.date(2024, 9, 17)          # the day the account was made: the hamster's birthday
 HERE = os.path.dirname(os.path.abspath(__file__))
 # Example dark-terminal / warm orange palette
-PAPER, NAVY, FIELD = "#F5F8FD", "#0A0A0A", "#DB2777"
-LSQ, LINE, GROUND = "#EC4899", "#F472B6", "#E5E7EB"
+# Deep plum/berry box to match your deep pink theme
+PAPER, NAVY, FIELD = "#FFF1F2", "#1A0A14", "#DB2777"
+LSQ, LINE, GROUND = "#EC4899", "#F9A8D4", "#FCE7F3"
 WHITE = "#FFFFFF"
-SKY, INK, SHADE = "#141414", "#0A0A0A", "#050505"
-DOT, CLOUD = "#262626", "#333333"
-TILE, CREAM = "#DB2777", "#FBCFE8"
+SKY, INK, SHADE = "#4A1230", "#1F0714", "#12040B"
+DOT, CLOUD = "#6B1D47", "#7C2252"      # dots & clouds, a step lighter than SKY
+TILE, CREAM = "#EC4899", "#FBCFE8"
 THEMES = {
-    "light": {"card": "#FFFFFF", "edge": "#E5E7EB", "accent": "#BE185D", "text": "#111827", "soft": "#6B7280", "empty": "#D1D5DB", "bezel": "#111827"},
-    "dark": {"card": "#0D1117", "edge": "#21262D", "accent": "#EC4899", "text": "#E6EDF3", "soft": "#8B949E", "empty": "#30363D", "bezel": "#30363D"},
+    "light": {"card": "#FFF5F7", "edge": "#FBCFE8", "accent": "#BE185D", "text": "#1F0714", "soft": "#831843", "empty": "#F9A8D4", "bezel": "#4A1230"},
+    "dark": {"card": "#1A0A14", "edge": "#3B142B", "accent": "#EC4899", "text": "#FCE7F3", "soft": "#D6A8C1", "empty": "#4A1B36", "bezel": "#4A1B36"},
 }
 
 # supermemory's brand colours, plus the banner's own navy, ink and orange tile
