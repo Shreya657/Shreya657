@@ -18,18 +18,18 @@ Standard library only; the art in art/ is drawn once, ahead of time.
 import base64, datetime as dt, json, os, re, urllib.request
 
 USER = "Shreya657"
-JOINED = dt.date(2024, 1, 7)          # the day the account was made: the hamster's birthday
+JOINED = dt.date(2024, 9, 17)          # the day the account was made: the hamster's birthday
 HERE = os.path.dirname(os.path.abspath(__file__))
 # Example dark-terminal / warm orange palette
-PAPER, NAVY, FIELD = "#F5F8FD", "#0A0A0A", "#F97316"
-LSQ, LINE, GROUND = "#FB923C", "#FDBA74", "#E5E7EB"
+PAPER, NAVY, FIELD = "#F5F8FD", "#0A0A0A", "#DB2777"
+LSQ, LINE, GROUND = "#EC4899", "#F472B6", "#E5E7EB"
 WHITE = "#FFFFFF"
 SKY, INK, SHADE = "#141414", "#0A0A0A", "#050505"
 DOT, CLOUD = "#262626", "#333333"
-TILE, CREAM = "#F97316", "#FDE68A"
+TILE, CREAM = "#DB2777", "#FBCFE8"
 THEMES = {
-    "light": {"card": "#FFFFFF", "edge": "#E5E7EB", "accent": "#EA580C", "text": "#111827", "soft": "#6B7280", "empty": "#D1D5DB", "bezel": "#111827"},
-    "dark": {"card": "#0D1117", "edge": "#21262D", "accent": "#F97316", "text": "#E6EDF3", "soft": "#8B949E", "empty": "#30363D", "bezel": "#30363D"},
+    "light": {"card": "#FFFFFF", "edge": "#E5E7EB", "accent": "#BE185D", "text": "#111827", "soft": "#6B7280", "empty": "#D1D5DB", "bezel": "#111827"},
+    "dark": {"card": "#0D1117", "edge": "#21262D", "accent": "#EC4899", "text": "#E6EDF3", "soft": "#8B949E", "empty": "#30363D", "bezel": "#30363D"},
 }
 
 # supermemory's brand colours, plus the banner's own navy, ink and orange tile
