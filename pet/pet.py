@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The tiny pixel hamster at the top of github.com/heymuskann.
+"""The tiny pixel hamster at the top of github.com/Shreya657.
 
 It reads my public contribution graph, then draws the hamster twice, as pet-light.svg
 and pet-dark.svg, and the README shows the one that matches your GitHub theme.
