@@ -241,7 +241,7 @@ def draw(theme, st):
     T_WAKE, T_BUB, T_GLASS, T_HOP, T_OUT, T_SLEEP = 1.4, 2.35, 4.15, 6.6, 10.9, 11.3
     T_DOWN = T_SLEEP + .45
     FALLS = [(0.85, -36), (1.55, 44)]
-   LINES = [
+   LINES = [    
         [("hi,", 2.55, 1), ("i'm", 2.9, 1), ("shreya", 3.25, 2)],
         [("backend", 4.7, 2), ("and", 5.05, 1)],
         [("full", 5.35, 1), ("stack", 5.65, 1), ("dev", 5.95, 1)],
